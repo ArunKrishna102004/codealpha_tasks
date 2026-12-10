@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+# Unused Flask webpage files
+app.py
+static/
+templates/
+
+# Duplicate dataset folder
+statlog+german+credit+data/
